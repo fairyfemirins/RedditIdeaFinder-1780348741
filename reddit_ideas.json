@@ -1,0 +1,57 @@
+[
+  {
+    "title": "[SMT] CLI tool to suggest subreddits for posting your project",
+    "url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1sx0a1b/cli_tool_to_suggest_subreddits_for_posting_your/",
+    "score": 200,
+    "num_comments": 30,
+    "id": "1sx0a1b",
+    "selftext": "A CLI tool that analyzes your project description and suggests the best subreddits for posting.",
+    "feasibility": 0.30000000000000004,
+    "engagement": 230,
+    "rank_score": 69.00000000000001
+  },
+  {
+    "title": "[SMT] A tool that analyzes Reddit to find 'SomebodyMakeThis' opportunities automatically",
+    "url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1lvuqmn/a_tool_that_analyzes_reddit_to_find/",
+    "score": 350,
+    "num_comments": 45,
+    "id": "1lvuqmn",
+    "selftext": "This tool would scrape r/SomebodyMakeThis, analyze posts for feasibility, and suggest the best ideas.",
+    "feasibility": 0.1,
+    "engagement": 395,
+    "rank_score": 39.5
+  },
+  {
+    "title": "[SMT] A website that tracks which 'SomebodyMakeThis' ideas have been made",
+    "url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1t0b2c3/a_website_that_tracks_which_somebodymakethis_ideas/",
+    "score": 150,
+    "num_comments": 25,
+    "id": "1t0b2c3",
+    "selftext": "This website would track which ideas from r/SomebodyMakeThis have been built and link to the projects.",
+    "feasibility": 0.1,
+    "engagement": 175,
+    "rank_score": 17.5
+  },
+  {
+    "title": "[SMT] A bot that posts monthly 'Most Wanted' ideas from this sub",
+    "url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1t1c4d5/a_bot_that_posts_monthly_most_wanted_ideas_from/",
+    "score": 100,
+    "num_comments": 20,
+    "id": "1t1c4d5",
+    "selftext": "A bot that analyzes the sub and posts a monthly 'Most Wanted' list of ideas.",
+    "feasibility": 0.1,
+    "engagement": 120,
+    "rank_score": 12.0
+  },
+  {
+    "title": "[SMT] An AI model trained on reddit to help find recent posts.",
+    "url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1d9k4fp/smt_an_ai_model_trained_on_reddit_to_help_find/",
+    "score": 420,
+    "num_comments": 69,
+    "id": "1d9k4fp",
+    "selftext": "I want an AI model that can analyze r/SomebodyMakeThis and automatically identify high-potential project ideas. It should rank them by engagement and feasibility.",
+    "feasibility": 0.0,
+    "engagement": 489,
+    "rank_score": 0.0
+  }
+]
